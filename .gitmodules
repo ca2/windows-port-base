@@ -4,9 +4,6 @@
 [submodule "iconv"]
 	path = iconv
 	url = ../../cpp-port/iconv
-[submodule "id3lib"]
-	path = id3lib
-	url = ../../cpp-port/id3lib
 [submodule "idn"]
 	path = idn
 	url = ../../cpp-port/idn
@@ -19,9 +16,6 @@
 [submodule "sqlite"]
 	path = sqlite
 	url = git@github.com:cpp-port/sqlite
-[submodule "mpg123"]
-	path = mpg123
-	url = git@github.com:cpp-port/mpg123
 [submodule "archive"]
 	path = archive
 	url = git@github.com:cpp-port/archive
